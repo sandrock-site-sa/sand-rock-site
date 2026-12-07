@@ -1,2 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://sand-rock.com/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://sand-rock.com/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://sand-rock.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://sand-rock.com/en.html"/></url>
+<url><loc>https://sand-rock.com/en.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://sand-rock.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://sand-rock.com/en.html"/></url>
+</urlset>
