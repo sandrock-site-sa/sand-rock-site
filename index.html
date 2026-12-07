@@ -5,6 +5,9 @@
 <title>ساند الصخور الحديثة | تفجير وتكسير الصخور في المملكة العربية السعودية</title>
 <meta name="description" content="ساند الصخور الحديثة: شركة سعودية في جدة متخصصة في تفجير وتكسير الصخور والتدعيم والدراسات الجيولوجية، بخبرة منذ عام 2000 ومشاريع في كل مناطق المملكة.">
 <link rel="canonical" href="https://sand-rock.com/">
+<link rel="alternate" hreflang="ar" href="https://sand-rock.com/">
+<link rel="alternate" hreflang="en" href="https://sand-rock.com/en.html">
+<link rel="alternate" hreflang="x-default" href="https://sand-rock.com/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ساند الصخور الحديثة | Modern Sand">
 <meta property="og:title" content="ساند الصخور الحديثة | تفجير وتكسير الصخور في المملكة العربية السعودية"><meta property="og:description" content="ساند الصخور الحديثة: شركة سعودية في جدة متخصصة في تفجير وتكسير الصخور والتدعيم والدراسات الجيولوجية، بخبرة منذ عام 2000 ومشاريع في كل مناطق المملكة.">
@@ -439,8 +442,8 @@ function set(l){const t=T[l],d=document.documentElement;d.lang=l;d.dir=l=='ar'?'
  vals.innerHTML=t.vals.map((x,i)=>'<div><i>'+pad(i+1)+'</i>'+x+'</div>').join('');
  tl.innerHTML=t.tl.map(x=>'<li>'+x+'</li>').join('');
  lg.textContent=l=='ar'?'EN':'عربي';localStorage.l=l}
-lg.onclick=()=>set(document.documentElement.lang=='ar'?'en':'ar');
-set(location.hash=='#en'?'en':location.hash=='#ar'?'ar':(localStorage.l||'ar'));
+lg.onclick=()=>{location.href='en.html'};
+set('ar');
 addEventListener('scroll',()=>hd.classList.toggle('solid',scrollY>40));hd.classList.toggle('solid',scrollY>40);
 hv.addEventListener('loadeddata',()=>{hv.style.display='block';hv.play()});hv.load();
 fm.onsubmit=e=>{e.preventDefault();const m=`${fn.value}\n${fp.value}\n${fd.value}`;location.href='https://wa.me/966599119966?text='+encodeURIComponent(m)};
